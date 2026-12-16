@@ -2,9 +2,13 @@
 
 레트로 게임 한글패치를 **버튼 몇 번으로** 적용하고, 안드로이드 게임기(Retroid 등)로 보내 주는 Windows 앱이에요.
 
-![파일을 넣고, 정리하고, 한글패치를 적용하는 모습](docs/quick-start.gif)
+### ▶ 사용법 영상 (1분 20초)
 
-▶ **[사용법 영상 받기 (MP4, 1분 20초, 1.4 MB)](https://github.com/Nickelback53/retro-translate-patch/raw/main/docs/retrohangul-guide.mp4)** — 처음부터 끝까지 한 번에 볼 수 있어요.
+[![레트로 한글 사용법 영상 — 누르면 유튜브에서 재생돼요](https://img.youtube.com/vi/XqqqOzm1Ihw/maxresdefault.jpg)](https://youtu.be/XqqqOzm1Ihw)
+
+**[유튜브에서 보기](https://youtu.be/XqqqOzm1Ihw)** · [영상 파일 받기 (MP4, 1.4 MB)](https://github.com/Nickelback53/retro-translate-patch/raw/main/docs/retrohangul-guide.mp4)
+
+![파일을 넣고, 정리하고, 한글패치를 적용하는 모습](docs/quick-start.gif)
 
 > 그림과 영상에 나오는 「샘플 게임」은 설명용으로 만든 가짜 파일이에요. 실제 게임 파일은 들어 있지 않아요.
 
