@@ -4,7 +4,7 @@
 
 ![파일을 넣고, 정리하고, 한글패치를 적용하는 모습](docs/quick-start.gif)
 
-▶ **[사용법 영상 보기 (1분 20초)](https://github.com/Nickelback53/retro-translate-patch/raw/main/docs/retrohangul-guide.mp4)** — 처음부터 끝까지 한 번에 볼 수 있어요.
+▶ **[사용법 영상 받기 (MP4, 1분 20초, 1.4 MB)](https://github.com/Nickelback53/retro-translate-patch/raw/main/docs/retrohangul-guide.mp4)** — 처음부터 끝까지 한 번에 볼 수 있어요.
 
 > 그림과 영상에 나오는 「샘플 게임」은 설명용으로 만든 가짜 파일이에요. 실제 게임 파일은 들어 있지 않아요.
 
@@ -81,6 +81,8 @@
 PS Vita 처럼 파일 여러 개를 고치는 패치 묶음은, 묶음 줄의 「AI에게 맡기기」를 누르세요.
 AI 가 설명서와 체크섬 목록을 읽고, 내 PC 에서 게임 파일을 찾아 **적용 계획**을 세워요. 왼쪽 아래 창에서 진행 상황이 보이고,
 AI 가 물어보면 그 창에서 답하면 돼요.
+
+![「AI에게 맡기기」부터 한글판 폴더가 만들어지기까지](docs/ai-flow.gif)
 
 ![AI 가 설명서를 읽고 게임 파일을 찾는 중](docs/images/07-ai-working.png)
 
