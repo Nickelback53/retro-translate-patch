@@ -1,7 +1,223 @@
 {
 "schema": 1,
-"updated": "2026-12-14",
+"updated": "2026-12-17",
 "entries": [
+{
+"platform": "GBA",
+"title": "드래곤볼 Z 손오공의 유산 II Kai (한국어 추가 패치)",
+"version": "1.0",
+"author": "7cloud",
+"date": "2026-12-15",
+"url": "https://7cloud.tistory.com/47"
+},
+{
+"platform": "PS2",
+"title": "무쌍 오로치",
+"version": "1.1.1",
+"author": "7cloud",
+"date": "2026-11-11",
+"url": "https://7cloud.tistory.com/46"
+},
+{
+"platform": "GBA",
+"title": "드래곤볼 Z 부우의 분노",
+"version": "1.0",
+"author": "7cloud",
+"date": "2026-11-09",
+"url": "https://7cloud.tistory.com/45"
+},
+{
+"platform": "PSP",
+"title": "무쌍 오로치",
+"version": "1.0",
+"author": "7cloud",
+"date": "2026-11-08",
+"url": "https://7cloud.tistory.com/44"
+},
+{
+"platform": "PSV",
+"title": "드래곤볼 Z 배틀 오브 Z",
+"version": "1.0",
+"author": "7cloud",
+"date": "2026-11-03",
+"url": "https://7cloud.tistory.com/42"
+},
+{
+"platform": "PSV",
+"title": "왕과 마왕과 7인의 공주들 ~신 왕이야기~",
+"version": "1.0",
+"author": "7cloud",
+"date": "2026-11-03",
+"url": "https://7cloud.tistory.com/43"
+},
+{
+"platform": "GBA",
+"title": "드래곤볼 Z 손오공의 유산 II",
+"version": "1.0",
+"author": "7cloud",
+"date": "2026-11-01",
+"url": "https://7cloud.tistory.com/41"
+},
+{
+"platform": "GBA",
+"title": "드래곤볼 Z 손오공의 유산",
+"version": "1.0",
+"author": "7cloud",
+"date": "2026-10-31",
+"url": "https://7cloud.tistory.com/40"
+},
+{
+"platform": "SFC",
+"title": "드래곤볼 Z 초사이어 전설",
+"version": "1.7",
+"author": "7cloud",
+"date": "2026-10-28",
+"url": "https://7cloud.tistory.com/39"
+},
+{
+"platform": "PSV",
+"title": "슬라이 쿠퍼: 시간 속 도둑들",
+"version": "",
+"author": "7cloud",
+"date": "2026-10-19",
+"url": "https://7cloud.tistory.com/38"
+},
+{
+"platform": "PSP",
+"title": "클래식 던전 X2",
+"version": "0.6.0",
+"author": "7cloud",
+"date": "2026-10-17",
+"url": "https://7cloud.tistory.com/37"
+},
+{
+"platform": "PS3",
+"title": "슬라이 쿠퍼: 시간 속 도둑들",
+"version": "0.9.0",
+"author": "7cloud",
+"date": "2026-10-15",
+"url": "https://7cloud.tistory.com/36"
+},
+{
+"platform": "Windows",
+"title": "킹덤 하츠 358/2 데이즈 (한글 자막)",
+"version": "0.9.0",
+"author": "7cloud",
+"date": "2026-10-13",
+"url": "https://7cloud.tistory.com/35"
+},
+{
+"platform": "PSP",
+"title": "반지의 제왕: 택틱스",
+"version": "1.0",
+"author": "7cloud",
+"date": "2026-10-12",
+"url": "https://7cloud.tistory.com/32"
+},
+{
+"platform": "Windows",
+"title": "킹덤 하츠 드림 드롭 디스턴스 HD",
+"version": "1.0.0",
+"author": "7cloud",
+"date": "2026-10-12",
+"url": "https://7cloud.tistory.com/34"
+},
+{
+"platform": "Windows",
+"title": "킹덤 하츠 2 파이널 믹스 (한글 지역 배너 모드)",
+"version": "",
+"author": "7cloud",
+"date": "2026-10-09",
+"url": "https://7cloud.tistory.com/31"
+},
+{
+"platform": "Windows",
+"title": "킹덤 하츠 Birth by Sleep 파이널 믹스",
+"version": "0.9.0",
+"author": "7cloud",
+"date": "2026-10-08",
+"url": "https://7cloud.tistory.com/28"
+},
+{
+"platform": "PS1",
+"title": "오다 노부나가전",
+"version": "0.4.0",
+"author": "7cloud",
+"date": "2026-10-08",
+"url": "https://7cloud.tistory.com/29"
+},
+{
+"platform": "Windows",
+"title": "킹덤 하츠 Re:Chain of Memories",
+"version": "1.0.1",
+"author": "7cloud",
+"date": "2026-10-04",
+"url": "https://7cloud.tistory.com/27"
+},
+{
+"platform": "Windows",
+"title": "킹덤 하츠 1 파이널 믹스",
+"version": "1.0.4",
+"author": "7cloud",
+"date": "2026-10-01",
+"url": "https://7cloud.tistory.com/26"
+},
+{
+"platform": "Windows",
+"title": "킹덤 하츠 2 파이널 믹스",
+"version": "1.0.9",
+"author": "7cloud",
+"date": "2026-09-27",
+"url": "https://7cloud.tistory.com/24"
+},
+{
+"platform": "PSV",
+"title": "셰이크다운 하와이",
+"version": "0.1",
+"author": "7cloud",
+"date": "2026-09-26",
+"url": "https://7cloud.tistory.com/23"
+},
+{
+"platform": "PS3",
+"title": "오버로드 2",
+"version": "0.9",
+"author": "7cloud",
+"date": "2026-09-24",
+"url": "https://7cloud.tistory.com/22"
+},
+{
+"platform": "PSP",
+"title": "구루민 (일본판)",
+"version": "0.1",
+"author": "7cloud",
+"date": "2026-09-20",
+"url": "https://7cloud.tistory.com/20"
+},
+{
+"platform": "PSP",
+"title": "밴티지 마스터 포터블",
+"version": "0.3",
+"author": "7cloud",
+"date": "2026-09-18",
+"url": "https://7cloud.tistory.com/19"
+},
+{
+"platform": "PSV",
+"title": "캐서린 풀 바디 (한글 보완패치)",
+"version": "0.2-preview",
+"author": "7cloud",
+"date": "2026-09-10",
+"url": "https://7cloud.tistory.com/16"
+},
+{
+"platform": "PSV",
+"title": "그랜드 킹덤",
+"version": "0.9-preview",
+"author": "7cloud",
+"date": "2026-08-27",
+"url": "https://7cloud.tistory.com/15"
+},
 {
 "platform": "FC",
 "title": "스위트 홈",
@@ -836,14 +1052,6 @@
 },
 {
 "platform": "PSP",
-"title": "브랜디쉬 다크 레버넌트",
-"version": "0.94",
-"author": "7cloud",
-"date": "2026-07-27",
-"url": "https://7cloud.tistory.com/12"
-},
-{
-"platform": "PSP",
 "title": "사신과 소녀",
 "version": "1.0",
 "author": "",
@@ -897,6 +1105,14 @@
 "author": "gusrud6151",
 "date": "2026-07-27",
 "url": "https://blog.naver.com/gusrud6151/224359646273"
+},
+{
+"platform": "PSP",
+"title": "브랜디쉬 다크 레버넌트",
+"version": "0.9.9",
+"author": "7cloud",
+"date": "2026-07-27",
+"url": "https://7cloud.tistory.com/12"
 },
 {
 "platform": "3DS",
@@ -1372,14 +1588,6 @@
 },
 {
 "platform": "PSP",
-"title": "구루민",
-"version": "1.0",
-"author": "7cloud",
-"date": "2026-07-22",
-"url": "https://7cloud.tistory.com/m/11"
-},
-{
-"platform": "PSP",
 "title": "극마계촌",
 "version": "1.0",
 "author": "mings-ko-patch",
@@ -1417,6 +1625,14 @@
 "author": "",
 "date": "2026-07-22",
 "url": "https://gall.dcinside.com/retrogame/191101"
+},
+{
+"platform": "PSP",
+"title": "구루민",
+"version": "1.0",
+"author": "7cloud",
+"date": "2026-07-22",
+"url": "https://7cloud.tistory.com/11"
 },
 {
 "platform": "DOS",
