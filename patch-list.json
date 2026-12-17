@@ -1,6 +1,6 @@
 {
 "schema": 1,
-"updated": "2026-12-17 17:13",
+"updated": "2026-12-17 17:15",
 "entries": [
 {
 "platform": "GBA",
@@ -2627,6 +2627,22 @@
 "url": "https://view5199.tistory.com/16"
 },
 {
+"platform": "NSW",
+"title": "실황 파워풀 프로야구 2024-2025",
+"version": "2",
+"author": "snake7594",
+"date": "2026-08-05",
+"url": "https://github.com/snake7594/Switch-Pawapuro2024-KR/releases"
+},
+{
+"platform": "NSW",
+"title": "노부나가의 야망 신생",
+"version": "4.5",
+"author": "snake7594",
+"date": "2026-08-05",
+"url": "https://github.com/snake7594/nobunaga-shinsei-korean-patch/releases"
+},
+{
 "platform": "PSP",
 "title": "이스 3 페르가나의 맹세",
 "version": "0.99Fix",
@@ -3065,14 +3081,6 @@
 "author": "",
 "date": "2026-07-30",
 "url": "https://cafe.naver.com/f-e/cafes/16259867/articles/33531"
-},
-{
-"platform": "NSW",
-"title": "실황 파워풀 프로야구 2024-2025",
-"version": "1.4",
-"author": "snake7594",
-"date": "2026-07-30",
-"url": "https://github.com/snake7594/Switch-Pawapuro2024-KR/releases"
 },
 {
 "platform": "PS1",
@@ -3777,14 +3785,6 @@
 "author": "evegood99",
 "date": "2026-07-24",
 "url": "https://github.com/evegood99/KR_PATCH_AGES/releases"
-},
-{
-"platform": "NSW",
-"title": "노부나가의 야망 신생",
-"version": "4.0",
-"author": "snake7594",
-"date": "2026-07-24",
-"url": "https://github.com/snake7594/nobunaga-shinsei-korean-patch/releases"
 },
 {
 "platform": "NSW",
@@ -9148,8 +9148,8 @@
 },
 {
 "platform": "MSX2",
-"title": "룬 마스터 2",
-"version": "",
+"title": "룬마스터 2",
+"version": "test",
 "author": "nsm53p",
 "date": "2018-12-15",
 "url": "https://nsm53p.tistory.com/811"
