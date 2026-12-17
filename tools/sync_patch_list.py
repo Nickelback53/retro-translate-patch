@@ -15,6 +15,8 @@ everything that changes the list ends here. Run by .github/workflows/sync-patch-
 * Blog: patch posts (category 한글화/…) that the list does not have yet are added; the
   game name is cut from the post title, so fix it in the sheet if it reads oddly —
   a row in the sheet always wins over the blog for the same post.
+* The same post and game twice (`룬 마스터 2` / `룬마스터 2` — spaces and letter case
+  aside) is kept once, the first row; the log names the rows left out.
 
 The file is rewritten only when the entries change (newest date first).
 """
@@ -94,6 +96,12 @@ def post_key(url: str) -> str:
     if host.endswith(".tistory.com") and path.startswith("/m/"):
         path = path[2:]
     return host + path.rstrip("/") + (f"?{u.query}" if u.query else "")
+
+
+def same_game(e: dict) -> tuple:
+    """One post may release several games, so only the same post *and* the same game is a
+    copy; spaces and letter case in the name do not make another game."""
+    return (post_key(e["url"]), e["platform"].lower(), re.sub(r"\s+", "", e["title"]).lower())
 
 
 def entry(platform: str, title: str, version: str, date: str, url: str) -> dict:
@@ -222,14 +230,16 @@ def main() -> int:
         print(f"블로그 새 글: {e['platform']} | {e['title']} | {e['version']} | {e['url']}")
 
     entries = base + new
-    # A row copied twice in the sheet. One post may release several games, so
-    # only the same post *and* the same game counts as a copy.
-    seen, unique = set(), []
+    # A row copied twice in the sheet: keep the first.
+    seen, unique = {}, []
     for e in entries:
-        k = (post_key(e["url"]), e["platform"].lower(), e["title"].lower())
-        if k not in seen:
-            seen.add(k)
-            unique.append(e)
+        k = same_game(e)
+        if k in seen:
+            print(f"::notice::같은 글의 같은 게임이 두 줄이라 앞의 줄만 남겨요: "
+                  f"「{seen[k]['title']}」 ← 「{e['title']}」 ({e['platform']}, {e['url']})")
+            continue
+        seen[k] = e
+        unique.append(e)
     unique.sort(key=lambda e: e["date"], reverse=True)
 
     if unique == old:
