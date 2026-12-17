@@ -1,6 +1,6 @@
 {
 "schema": 1,
-"updated": "2026-12-17 17:15",
+"updated": "2026-12-17 17:36",
 "entries": [
 {
 "platform": "GBA",
@@ -1605,7 +1605,7 @@
 {
 "platform": "3DS",
 "title": "판타지 라이프",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-22",
 "url": "https://github.com/snake759494/fantasy-life-3ds-korean-patch/releases"
@@ -1669,7 +1669,7 @@
 {
 "platform": "PSP",
 "title": "F1 2009",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-19",
 "url": "https://github.com/snake759494/f1-2009-psp-korean-patch/releases"
@@ -1765,7 +1765,7 @@
 {
 "platform": "NDS",
 "title": "세계수의 미궁 II 제왕의 성배",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-18",
 "url": "https://github.com/snake759494/sekaiju2-nds-korean-patch/releases"
@@ -1805,7 +1805,7 @@
 {
 "platform": "3DS",
 "title": "요괴삼국지",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-17",
 "url": "https://github.com/snake759494/youkai-sangokushi-3ds-korean-patch/releases"
@@ -1813,7 +1813,7 @@
 {
 "platform": "PS2",
 "title": "포포로크로이스 ~시작의 모험~",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-17",
 "url": "https://github.com/snake759494/popolocrois-hajimari-no-bouken-ps2-korean-patch/releases"
@@ -1821,7 +1821,7 @@
 {
 "platform": "PS2",
 "title": "포포로크로이스 ~달의 규율의 모험~",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-17",
 "url": "https://github.com/snake759494/popolocrois-tsuki-no-okite-no-bouken-korean-patch/releases"
@@ -1837,7 +1837,7 @@
 {
 "platform": "PSP",
 "title": "가치토라! ~폭주 교사 in High School~",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-16",
 "url": "https://github.com/snake759494/gachitora-abarenbou-kyoushi-psp-korean-patch/releases"
@@ -1869,7 +1869,7 @@
 {
 "platform": "PS2",
 "title": "판저 프론트 Ausf.B",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-15",
 "url": "https://github.com/snake759494/panzer-front-ausf-b-ps2-korean-patch/releases"
@@ -1877,7 +1877,7 @@
 {
 "platform": "PS2",
 "title": "뉴 룸매니아 또르륵 청춘",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-15",
 "url": "https://github.com/snake759494/new-roommania-porori-seishun-ps2-korean-patch/releases"
@@ -1941,7 +1941,7 @@
 {
 "platform": "PS2",
 "title": "다운힐 도미네이션",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-13",
 "url": "https://github.com/snake759494/downhill-domination-ps2-korean-patch/releases"
@@ -1973,7 +1973,7 @@
 {
 "platform": "PS2",
 "title": "다크와치",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-11",
 "url": "https://github.com/snake759494/darkwatch-ps2-korean-patch/releases"
@@ -1989,7 +1989,7 @@
 {
 "platform": "PS2",
 "title": "배트맨 비긴즈",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-10",
 "url": "https://github.com/snake759494/batman-begins-korean-patch/releases"
@@ -2013,7 +2013,7 @@
 {
 "platform": "PS2",
 "title": "워쉽 거너 2 ~강철의 포효~",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-09",
 "url": "https://github.com/snake759494/warship-gunner-2-korean-patch/releases"
@@ -2077,7 +2077,7 @@
 {
 "platform": "PS2",
 "title": "WWE SmackDown! Here Comes the Pain",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-10-05",
 "url": "https://github.com/snake759494/wwe-smackdown-hctp-korean-patch/releases"
@@ -2157,7 +2157,7 @@
 {
 "platform": "PS2",
 "title": "질 올 인피니트",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-30",
 "url": "https://github.com/snake759494/zill-oll-infinite-korean-patch/releases"
@@ -2245,7 +2245,7 @@
 {
 "platform": "PS2",
 "title": "GANTZ The Game",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-26",
 "url": "https://github.com/snake759494/gantz-the-game-korean-patch/releases"
@@ -2261,7 +2261,7 @@
 {
 "platform": "PS2",
 "title": "토니 호크 프로 스케이터 3",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-25",
 "url": "https://github.com/snake759494/tony-hawks-pro-skater-3-korean-patch/releases"
@@ -2269,7 +2269,7 @@
 {
 "platform": "PSP",
 "title": "우격자의 관 포터블",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-25",
 "url": "https://github.com/snake759494/amagoushi-no-yakata-korean-patch/releases"
@@ -2293,7 +2293,7 @@
 {
 "platform": "PS2",
 "title": "테니스의 왕자 최강 팀을 결성하라!",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-24",
 "url": "https://github.com/snake759494/tennis-no-oujisama-saikyou-team-korean-patch/releases"
@@ -2341,7 +2341,7 @@
 {
 "platform": "PS2",
 "title": "스탠다드 대전략 잃어버린 승리",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-15",
 "url": "https://github.com/snake759494/standard-daisenryaku-ushinawareta-shouri-korean-patch/releases"
@@ -2373,7 +2373,7 @@
 {
 "platform": "Windows",
 "title": "캐슬바니아 어드밴스 컬렉션 (한글 롬 주입 도구)",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-14",
 "url": "https://github.com/snake759494/castlevania-advance-collection-korean-patch/releases"
@@ -2421,7 +2421,7 @@
 {
 "platform": "PSP",
 "title": "악마성 드라큘라 X 크로니클",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-14",
 "url": "https://github.com/snake759494/dracula-x-chronicles-korean-patch/releases"
@@ -2461,7 +2461,7 @@
 {
 "platform": "PS2",
 "title": "스탠다드 대전략 전격전",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-14",
 "url": "https://github.com/snake759494/standard-daisenryaku-dengekisen-korean-patch/releases"
@@ -2469,7 +2469,7 @@
 {
 "platform": "PS1",
 "title": "에코에코 아자락 -WIZARD OF DARKNESS-",
-"version": "1",
+"version": "1.0",
 "author": "snake759494",
 "date": "2026-09-14",
 "url": "https://github.com/snake759494/eko-eko-azarak-korean-patch/releases"
@@ -2629,7 +2629,7 @@
 {
 "platform": "NSW",
 "title": "실황 파워풀 프로야구 2024-2025",
-"version": "2",
+"version": "2.0",
 "author": "snake7594",
 "date": "2026-08-05",
 "url": "https://github.com/snake7594/Switch-Pawapuro2024-KR/releases"
@@ -2892,14 +2892,6 @@
 },
 {
 "platform": "PS1",
-"title": "슈퍼로봇대전 컴플리트 박스",
-"version": "0.10.7",
-"author": "snake7594",
-"date": "2026-07-31",
-"url": "https://github.com/snake7594/srwcb-korean-patch/releases"
-},
-{
-"platform": "PS1",
 "title": "테일즈 오브 데스티니 1",
 "version": "0.35",
 "author": "kiwoo0324",
@@ -3017,14 +3009,6 @@
 "author": "",
 "date": "2026-07-30",
 "url": "https://gall.dcinside.com/mgallery/board/view/?id=retrogame&no=195465&page=2"
-},
-{
-"platform": "GBA",
-"title": "슈퍼로봇대전 J",
-"version": "1.9",
-"author": "snake7594",
-"date": "2026-07-30",
-"url": "https://github.com/snake7594/GBA-SRW-J/releases"
 },
 {
 "platform": "GC",
@@ -3219,36 +3203,12 @@
 "url": "https://blog.naver.com/santhaim/224349302275"
 },
 {
-"platform": "GBA",
-"title": "노부나가의 야망",
-"version": "1",
-"author": "snake7594",
-"date": "2026-07-29",
-"url": "https://github.com/snake7594/gba-nobunaga-korean-patch/releases/"
-},
-{
-"platform": "GC",
-"title": "슈퍼로봇대전 GC",
-"version": "1.0.15",
-"author": "snake7594",
-"date": "2026-07-29",
-"url": "https://github.com/snake7594/srw-gc-korean-patch/releases"
-},
-{
 "platform": "MD",
 "title": "슈퍼 대전략",
 "version": "0.8",
 "author": "evegood99",
 "date": "2026-07-29",
 "url": "https://github.com/evegood99/KR_PATCH_AGES/releases/"
-},
-{
-"platform": "NDS",
-"title": "노부나가의 야망 DS 2",
-"version": "1.9.1",
-"author": "snake7594",
-"date": "2026-07-29",
-"url": "https://github.com/snake7594/nobunaga-ds2-kr/releases"
 },
 {
 "platform": "NDS",
@@ -3723,14 +3683,6 @@
 "url": "https://cafe.naver.com/hansicgu/33368"
 },
 {
-"platform": "PS2",
-"title": "스타오션 3 디렉터스 컷",
-"version": "1.2.1",
-"author": "snake7594",
-"date": "2026-07-25",
-"url": "https://github.com/snake7594/so3dc-korean-tools/releases"
-},
-{
 "platform": "PSP",
 "title": "건담 배틀 유니버스",
 "version": "1.2",
@@ -3849,14 +3801,6 @@
 "author": "",
 "date": "2026-07-24",
 "url": "https://cafe.naver.com/hansicgu/33327"
-},
-{
-"platform": "PSP",
-"title": "전장의 발큐리아 2",
-"version": "36",
-"author": "snake7594",
-"date": "2026-07-24",
-"url": "https://github.com/snake7594/vc2-korean-patch/releases/"
 },
 {
 "platform": "SFC",
@@ -4403,14 +4347,6 @@
 "url": "https://this1.tistory.com/104"
 },
 {
-"platform": "NDS",
-"title": "슈퍼로봇대전 K",
-"version": "1.17",
-"author": "snake7594",
-"date": "2026-07-17",
-"url": "https://github.com/snake7594/NDS-SRW-K/releases"
-},
-{
 "platform": "PS1",
 "title": "크래시 밴디쿳 3 워프드",
 "version": "0.9.3",
@@ -4465,14 +4401,6 @@
 "author": "",
 "date": "2026-07-16",
 "url": "https://teammp.diskstation.me/139.php"
-},
-{
-"platform": "NDS",
-"title": "슈퍼로봇대전 L (폰트교체+이미지 추가)",
-"version": "1.2",
-"author": "snake7594",
-"date": "2026-07-16",
-"url": "https://github.com/snake7594/SRWL-Galmuri11/releases/"
 },
 {
 "platform": "PS1",
@@ -4715,14 +4643,6 @@
 "url": "https://blog.naver.com/prara2/224345428083"
 },
 {
-"platform": "3DS",
-"title": "컬드셉트 리볼트",
-"version": "1.7",
-"author": "snake7594",
-"date": "2026-07-12",
-"url": "https://github.com/snake7594/culdcept-revolt-korean/releases"
-},
-{
 "platform": "GBA",
 "title": "어드밴스 워즈 1",
 "version": "0.47",
@@ -4771,14 +4691,6 @@
 "url": "https://github.com/mcpads/puyo-puyo-kr-patch"
 },
 {
-"platform": "GC",
-"title": "SD 건담 가챠폰 워즈",
-"version": "2.9",
-"author": "snake7594",
-"date": "2026-07-11",
-"url": "https://github.com/snake7594/SD-Gundam-Gashapon-Wars-KR/releases"
-},
-{
 "platform": "GG",
 "title": "마도물어 A",
 "version": "0.1.0",
@@ -4809,14 +4721,6 @@
 "author": "kimjh-eclipse",
 "date": "2026-07-11",
 "url": "https://kimjh-eclipse.github.io/sangokushi-taisen-ds-kr"
-},
-{
-"platform": "NDS",
-"title": "천외마경 Ⅱ 만지마루",
-"version": "3.3",
-"author": "snake7594",
-"date": "2026-07-11",
-"url": "https://github.com/snake7594/NDS-Tengai-Makyou-II/releases"
 },
 {
 "platform": "NSW",
@@ -5081,14 +4985,6 @@
 "author": "",
 "date": "2026-07-03",
 "url": "https://teammp.diskstation.me/138.php"
-},
-{
-"platform": "PSP",
-"title": "나의 여름방학 포터블",
-"version": "0.1.3",
-"author": "snake7594",
-"date": "2026-07-03",
-"url": "https://github.com/snake7594/boku-natsu-portable-kr-patch/releases"
 },
 {
 "platform": "PS1",
