@@ -1,0 +1,46 @@
+# 한글패치 목록(patch-list.json)을 구글 시트와 블로그에서 다시 만든다.
+# 앱의 「목록 새로 받기」가 이 저장소의 patch-list.json 을 받으므로, 여기서 바뀌면 바로 앱에 보인다.
+# 시트 주소는 저장소 Settings → Secrets and variables → Actions → Variables 의 SHEET_CSV_URL.
+name: 한글패치 목록 갱신
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "시트 줄 수가 크게 줄었어도 그대로 반영"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: patch-list
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 시트·블로그에서 목록 만들기
+        env:
+          SHEET_CSV_URL: ${{ vars.SHEET_CSV_URL }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: python3 tools/sync_patch_list.py --sheet "$SHEET_CSV_URL" $FORCE
+
+      - name: 바뀌었으면 올리기
+        run: |
+          if git diff --quiet -- patch-list.json; then
+            echo "바뀐 것 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add patch-list.json
+          git commit -m "한글패치 목록 자동 갱신"
+          git push
