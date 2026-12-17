@@ -235,7 +235,10 @@ def main() -> int:
     if unique == old:
         print("바뀐 것 없음")
         return 0
-    data = {"schema": 1, "updated": dt.date.today().isoformat(), "entries": unique}
+    # Minutes, Korean time: the app keeps whichever list (bundled or downloaded) has the
+    # later `updated`, so two lists of the same day must still compare apart.
+    kst = dt.timezone(dt.timedelta(hours=9))
+    data = {"schema": 1, "updated": dt.datetime.now(kst).strftime("%Y-%m-%d %H:%M"), "entries": unique}
     out.write_text(json.dumps(data, ensure_ascii=False, indent=0) + "\n", encoding="utf-8", newline="\n")
     print(f"patch-list.json: {len(old)} → {len(unique)}줄")
     return 0
