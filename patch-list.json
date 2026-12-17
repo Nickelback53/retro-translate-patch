@@ -1,6 +1,6 @@
 {
 "schema": 1,
-"updated": "2026-12-17 17:36",
+"updated": "2026-12-17 18:39",
 "entries": [
 {
 "platform": "GBA",
@@ -5596,14 +5596,6 @@
 },
 {
 "platform": "NEOGEO",
-"title": "용호의 권",
-"version": "1.1",
-"author": "dsno",
-"date": "2026-05-03",
-"url": "https://dsno.tistory.com/1488"
-},
-{
-"platform": "NEOGEO",
 "title": "용호의 권 1",
 "version": "1.1",
 "author": "dsno",
@@ -6081,14 +6073,6 @@
 "author": "",
 "date": "2026-01-11",
 "url": "https://cafe.naver.com/hansicgu/32137"
-},
-{
-"platform": "N64",
-"title": "젤다의 전설 64",
-"version": "1.102",
-"author": "hanmarus",
-"date": "2026-01-10",
-"url": "https://hanmarus.tistory.com/157"
 },
 {
 "platform": "N64",
@@ -10321,14 +10305,6 @@
 "author": "nsm53p",
 "date": "2009-08-23",
 "url": "https://nsm53p.tistory.com/334"
-},
-{
-"platform": "MD",
-"title": "무사 알레스터",
-"version": "2.0",
-"author": "nsm53p",
-"date": "2009-07-25",
-"url": "https://nsm53p.tistory.com/319"
 },
 {
 "platform": "GBA",
