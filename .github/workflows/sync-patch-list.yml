@@ -1,4 +1,4 @@
-# 한글패치 목록(patch-list.json)을 구글 시트와 블로그에서 다시 만든다.
+# 한글패치 목록(patch-list.json)을 구글 시트에서 다시 만든다.
 # 앱의 「목록 새로 받기」가 이 저장소의 patch-list.json 을 받으므로, 여기서 바뀌면 바로 앱에 보인다.
 # 시트 주소는 저장소 Settings → Secrets and variables → Actions → Variables 의 SHEET_CSV_URL.
 name: 한글패치 목록 갱신
@@ -27,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: 시트·블로그에서 목록 만들기
+      - name: 시트에서 목록 만들기
         env:
           SHEET_CSV_URL: ${{ vars.SHEET_CSV_URL }}
           FORCE: ${{ inputs.force && '--force' || '' }}
