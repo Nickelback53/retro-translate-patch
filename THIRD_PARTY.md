@@ -17,6 +17,10 @@ PPMd `ppmd-rust` 는 CC0-1.0 / MIT-0 이에요.
 
 - **adb (Android SDK Platform-Tools)**: 게임기 화면에서 Google 약관에 동의한 뒤 Google 공식 주소에서 받아요.
 - **OpenAI Codex CLI** (Apache-2.0): 설정 → AI 에서 GitHub 의 OpenAI 공식 배포본을 받아요. 받은 파일이 공개된 SHA-256 과 같을 때만 설치해요.
+- **DroidDeck 킹덤 하츠 2 준비에 쓰는 도구** (「DroidDeck · 킹덤 하츠 2 한글패치 준비」에서 「내려받기」를 누를 때만):
+  - OpenKH release2-1818 (Apache-2.0): GitHub 의 OpenKH 공식 릴리스에서 받아요. 안의 LICENSE · NOTICE 도 그대로 태블릿에 넣어요.
+  - .NET 8 Desktop Runtime 8.0.34 x64 (Microsoft): Microsoft 공식 주소에서 받아요. 앱이 다시 나눠 주지 않아요.
+  - kh-droiddeck-cutscene-fix (GPL-3.0, Reddit Ok_Wolverine_9277): 원작자 글의 링크에서 받아요. 소스와 라이선스는 원작자 배포처에 있어요.
 
 ## 데이터
 
